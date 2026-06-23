@@ -1,0 +1,11 @@
+Создание Бота
+1. BotFather
+2. создание папки проекта, и файла в ней ".env", сразу свставляем буда ID бота "BOT_TOKEN="
+3. в BotFather команда "/mybots" выведет список всех ботов, млжно выбрать нужный и проделать с ним настройки.
+4. нас интересует Edit bot и Edit Commands
+5. Запуск main.py через терминал
+  
+python -m venv venv
+venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+
